@@ -1,0 +1,20 @@
+{
+  "profile": {
+    "name": "Demo Channel",
+    "followers": 1200
+  },
+  "posts": [
+    {
+      "id": 1,
+      "caption": "Hello world",
+      "likes": 120,
+      "comments": 10
+    },
+    {
+      "id": 2,
+      "caption": "Second post",
+      "likes": 80,
+      "comments": 5
+    }
+  ]
+}

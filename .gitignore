@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+*.sqlite3
+.pytest_cache/
+
+# Virtual env
+.venv/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Streamlit cache
+.streamlit/
+
+# App outputs
+backend/outputs/
+
+# Secrets
+.env
