@@ -1,13 +1,10 @@
 I built a full-stack AI application called Instagram Channel Analyzer. The backend, developed in FastAPI, collects Instagram data, summarizes account performance, and generates AI-based post recommendations with captions, hashtags, and justifications. The frontend is a Streamlit app that communicates with the backend via REST APIs, and I also integrated AI to generate custom thumbnails for the next post. Overall, it shows my skills in backend development, AI integration, and frontend UI.”
 This project is a full-stack AI-powered application that analyzes an Instagram channel, summarizes performance, recommends the next post, and even generates an AI-based thumbnail.
 The system is built with a FastAPI backend for data collection, analytics, and AI generation, and a Streamlit frontend that provides an interactive user interface.
-
 The development was completed in three phases across 3 days:
 
 Day 1 – Backend setup & data collection
-
 Day 2 – AI summaries & recommendations
-
 Day 3 – AI thumbnail generation & Streamlit UI
 
 Backend (FastAPI):
@@ -57,19 +54,13 @@ This makes the system modular and pluggable, so different LLMs or image models c
 For the frontend, I built a Streamlit app that communicates only through REST API calls—no direct imports from backend.
 
 Frontend features:
-
 Channel Data Collection: Button to trigger /collect-data and fetch Instagram data.
-
 Performance Summary: Fetches and displays AI-generated summaries from /summarize.
-
 Post Recommendation: Shows suggested caption, hashtags, and reasoning from /recommend.
-
 Thumbnail Generation: Sends caption input to /generate-thumbnail and displays the AI-generated image.
-
 User Experience: Loading states, error handling, and validation to make the UI smooth.
 
 Outcomes:
-
 At the end of the project, I had:
 A fully running FastAPI backend with 6 endpoints.
 Instagram channel data stored in data/channel_data.json.
@@ -78,3 +69,4 @@ AI-generated thumbnail image saved in outputs/next_post.png.
 A clean Streamlit UI that interacts only with REST API endpoints.
 
 A README.md with setup guide and screenshots for easy deployment.
+
