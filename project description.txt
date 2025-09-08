@@ -1,3 +1,4 @@
+I built a full-stack AI application called Instagram Channel Analyzer. The backend, developed in FastAPI, collects Instagram data, summarizes account performance, and generates AI-based post recommendations with captions, hashtags, and justifications. The frontend is a Streamlit app that communicates with the backend via REST APIs, and I also integrated AI to generate custom thumbnails for the next post. Overall, it shows my skills in backend development, AI integration, and frontend UI.”
 This project is a full-stack AI-powered application that analyzes an Instagram channel, summarizes performance, recommends the next post, and even generates an AI-based thumbnail.
 The system is built with a FastAPI backend for data collection, analytics, and AI generation, and a Streamlit frontend that provides an interactive user interface.
 
@@ -75,4 +76,5 @@ Instagram channel data stored in data/channel_data.json.
 AI-powered summaries and recommendations integrated.
 AI-generated thumbnail image saved in outputs/next_post.png.
 A clean Streamlit UI that interacts only with REST API endpoints.
+
 A README.md with setup guide and screenshots for easy deployment.
