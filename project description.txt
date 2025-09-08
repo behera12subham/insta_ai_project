@@ -1,0 +1,78 @@
+This project is a full-stack AI-powered application that analyzes an Instagram channel, summarizes performance, recommends the next post, and even generates an AI-based thumbnail.
+The system is built with a FastAPI backend for data collection, analytics, and AI generation, and a Streamlit frontend that provides an interactive user interface.
+
+The development was completed in three phases across 3 days:
+
+Day 1 – Backend setup & data collection
+
+Day 2 – AI summaries & recommendations
+
+Day 3 – AI thumbnail generation & Streamlit UI
+
+Backend (FastAPI):
+
+I built the backend using FastAPI with multiple endpoints to handle Instagram data, AI summaries, recommendations, and thumbnails.
+
+Key features I implemented:
+
+Project structure: Organized into main.py, models.py, utils.py, and ai.py.
+
+Endpoints:
+
+POST /collect-data → Fetches Instagram data (via Graph API or mock JSON).
+
+GET /health → Health check to verify server status.
+
+GET /metrics → Tracks request counts & response times.
+
+GET /summarize → Summarizes stored channel performance with AI.
+
+GET /recommend → Suggests next post (caption, hashtags, justification).
+
+POST /generate-thumbnail → Generates AI-powered image thumbnail (1080×1080 PNG).
+
+JSON I/O utilities: Implemented safe_read_json and safe_write_json to store/retrieve Instagram data reliably.
+
+.env configuration: Used environment variables to store API tokens securely.
+
+Error handling & retries: Added safe execution for API calls and file handling.
+
+AI Integration (Text & Image Generation)
+
+I created an AI abstraction layer (ai.py) so that the backend can work with different AI models (OpenAI, Gemini, HuggingFace, or Stable Diffusion).
+
+AI tasks implemented:
+
+Summarization: The /summarize endpoint parses collected JSON data and generates an AI-written summary of account performance.
+
+Recommendations: The /recommend endpoint produces a caption, hashtags, and justification for the next post.
+
+Thumbnail Generation: The /generate-thumbnail endpoint creates an AI-based 1080×1080 image for the recommended post.
+
+This makes the system modular and pluggable, so different LLMs or image models can be swapped in.
+
+ Frontend (Streamlit):
+
+For the frontend, I built a Streamlit app that communicates only through REST API calls—no direct imports from backend.
+
+Frontend features:
+
+Channel Data Collection: Button to trigger /collect-data and fetch Instagram data.
+
+Performance Summary: Fetches and displays AI-generated summaries from /summarize.
+
+Post Recommendation: Shows suggested caption, hashtags, and reasoning from /recommend.
+
+Thumbnail Generation: Sends caption input to /generate-thumbnail and displays the AI-generated image.
+
+User Experience: Loading states, error handling, and validation to make the UI smooth.
+
+Outcomes:
+
+At the end of the project, I had:
+A fully running FastAPI backend with 6 endpoints.
+Instagram channel data stored in data/channel_data.json.
+AI-powered summaries and recommendations integrated.
+AI-generated thumbnail image saved in outputs/next_post.png.
+A clean Streamlit UI that interacts only with REST API endpoints.
+A README.md with setup guide and screenshots for easy deployment.
